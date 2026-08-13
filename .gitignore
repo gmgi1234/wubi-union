@@ -1,0 +1,25 @@
+# 缓存与临时文件
+*.wdat
+*.wcmt
+*.wdb
+*.fp
+*.redb
+*.log
+
+# 备份文件
+*.bak*
+*.old*
+
+# 安装产物
+*.exe
+installer_output/
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,63 @@
+﻿[input]
+filter_mode = "gb18030"
+
+[input.auto_pair]
+english_pairs = [
+    "()",
+    "[]",
+    "{}",
+]
+
+[keys]
+activate_ime = "ctrl+space"
+page_keys = [
+    "pageupdown",
+    "minus_equal",
+    "comma_period",
+]
+
+[schema]
+active = "wubi_union_pinyin"
+available = [
+    "wubi_union",
+    "wubi_union_pinyin",
+    "wubi86",
+    "wubi86_pinyin",
+]
+
+[schema.codetable.auto_phrase]
+enabled = true
+
+[schema.codetable.frequency]
+enabled = true
+half_life = 0
+strategy = "step"
+
+[schema.english.frequency]
+half_life = 0
+
+[schema.pinyin.frequency]
+half_life = 0
+
+[ui.candidate]
+comment_template_horizontal = "${chaizi} {(${pinyin})} ${dict}"
+comment_template_vertical = "${chaizi} {(${pinyin})} ${dict}"
+flip_when_above = true
+layout = "vertical"
+per_page = 9
+swap_preedit_when_above = true
+
+[[ui.comment_dicts]]
+enabled = true
+id = "wubi06_code"
+label = "新世纪编码"
+path = "comments/wubi06_code.dict.yaml"
+schemas = [
+    "wubi_union",
+    "wubi_union_pinyin",
+    "wubi86",
+    "wubi86_pinyin",
+]
+
+[ui.tooltip]
+chaizi_enabled = true
